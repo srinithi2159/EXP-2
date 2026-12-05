@@ -93,15 +93,15 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### B. Load test
 
+
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-
-| 1 | 115|0.16|
-| 2 |120|0.18|
-| 3 |126|0.20|
-| 4 |129|0.21|
-| 5 |133|0.23|
-| 6 |135|0.24|
+| 1 | 115 | 0.16 |
+| 2 | 120 | 0.18 |
+| 3 | 126 | 0.20 |
+| 4 | 129 | 0.21 |
+| 5 | 133 | 0.23 |
+| 6 | 135 | 0.24 |
 
 
 ## FORMULA
@@ -114,13 +114,14 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-05 at 9 53 43 PM" src="https://github.com/user-attachments/assets/8285aa69-a0c8-43eb-b889-30ab552812c3" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-05 at 9 56 12 PM" src="https://github.com/user-attachments/assets/b1b3d162-8449-4a4d-8f25-3ac5c1d4ed83" />
 
-*[ Paste / draw the load characteristics graph here ]*
 
 **Figure 5:** Load characteristics
 
